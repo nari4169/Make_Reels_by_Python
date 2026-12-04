@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+.idea/
+
+# 개인 입력 자료와 결과물
+*.txt
+!request.txt
+*_홍보이미지/
+*.mp3
+*.mp4
+*.srt
+*.bak

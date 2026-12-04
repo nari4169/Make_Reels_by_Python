@@ -1,0 +1,12 @@
+# Python packages for make_reel.py  (Python 3.11 tested)
+# Install:  python -m pip install -r request.txt
+#
+# ffmpeg / ffprobe are NOT pip packages. Install them separately:
+#   Windows       : scoop install ffmpeg
+#   Raspberry Pi  : sudo apt install ffmpeg fonts-noto-cjk
+
+# TTS engine (default, --engine edge)
+edge-tts==7.4.2
+
+# TTS engine (optional, --engine gtts)
+gTTS==2.5.4
